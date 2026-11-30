@@ -27,7 +27,7 @@ async def global_error_handler(event: ErrorEvent):
 
 @dp.message(CommandStart())
 async def start(msg: Message):
-    await msg.reply(f"Вітаємо в Abstracty Bot⚡\n Ваш ID: {msg.from_user.id}") #type: ignore
+    await msg.reply(f"Вітаємо в Abstracty Bot⚡\nВаш ID: {msg.from_user.id}") #type: ignore
 
 async def main():
     await dp.start_polling(bot)
