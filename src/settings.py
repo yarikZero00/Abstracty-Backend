@@ -10,5 +10,7 @@ class Settings(BaseSettings):
     bot_token: str = Field()
     telegram_admins: list[int] = Field()
     frontend_url: str = Field()
+    bot_webhook_url: str = Field()
+    webhook_secret: str = Field()
 
 settings = Settings() # type: ignore
