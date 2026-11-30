@@ -1,6 +1,6 @@
 from fastapi import FastAPI
 
-from .forms import router as forms_router
+from src.app.handlers.forms import router as forms_router
 
 
 def import_handlers(app: FastAPI):

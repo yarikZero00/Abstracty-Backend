@@ -1,6 +1,6 @@
 from fastapi import FastAPI
 
-from app.handlers import import_handlers
+from src.app.handlers import import_handlers
 
 app = FastAPI()
 

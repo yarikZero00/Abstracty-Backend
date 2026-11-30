@@ -1,9 +1,9 @@
 from fastapi import APIRouter
 
-from ..models import ContactUsForm
-from ..media.texts import ContactUs, ContactUsMessage
-from bot.main import bot
-from settings import settings
+from src.app.models import ContactUsForm
+from src.app.media.texts import ContactUs, ContactUsMessage
+from src.bot.main import bot
+from src.settings import settings
 
 router = APIRouter(
     prefix="/form",
@@ -13,7 +13,7 @@ router = APIRouter(
 @router.post("/contactus")
 async def contact_us(form: ContactUsForm):
     text = ContactUsMessage if form.message else ContactUs
-    
+
     for admin_id in settings.telegram_admins:
         await bot.send_message(
             chat_id=admin_id,
