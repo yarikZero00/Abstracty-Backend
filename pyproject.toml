@@ -1,0 +1,10 @@
+[project]
+name = "abstracty-backend"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "aiogram>=3.34.0",
+    "fastapi[standard]>=0.165.0",
+]
